@@ -5113,5 +5113,60 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471500215-tijdritfiets-n7even-compleet-incl-wielen-zgan": {
+    "last_price": 1275.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets n7even • compleet incl wielen & zgan (m2471500215) — fietsen | racefietsen — 2dehands",
+    "last_location": "Ieper",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471358685-stopzetting-grote-collectie-retro-koersmateriaal": {
+    "last_price": 1.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "stopzetting grote collectie retro koersmateriaal (m2471358685) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "veerle",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471455761-ridley-dean": {
+    "last_price": 1850.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "ridley dean (m2471455761) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471404753-canyon-aeroad-cf-slx": {
+    "last_price": 1200.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon aeroad cf slx (m2471404753) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "dilbeek",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471375215-miniatuur-koersfietsjes-mountainbike-triatlonfiets": {
+    "last_price": 11.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "miniatuur koersfietsjes - mountainbike - triatlonfiets (m2471375215) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "mechelen-aan-de-maas",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
