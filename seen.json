@@ -5179,5 +5179,49 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2471974173-cervelo-soloist-2024-mei": {
+    "last_price": 4000.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cervelo soloist 2024 mei (m2471974173) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2245499157-cube-aerium-c-68x-slt-pro-race-triatlonfiets-s-m-l": {
+    "last_price": 6299.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cube aerium c:68x slt, pro, race, triatlonfiets, s, m, l (m2245499157) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472070447-canyon-speedmax-cf": {
+    "last_price": 4145.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon speedmax cf (m2472070447) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472059174-colnago-y1rs": {
+    "last_price": 9500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "colnago y1rs (m2472059174) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
