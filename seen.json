@@ -5223,5 +5223,38 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472174448-tijdritfiets-n7even-compleet-incl-wielen-in-zgan-staat": {
+    "last_price": 1350.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets n7even - compleet incl. wielen in zgan staat (m2472174448) — fietsen | racefietsen — 2dehands",
+    "last_location": "Ieper",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472453527-canyon-cf-slx-8-ultegra-di2-maat-m": {
+    "last_price": 6600.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon cf slx 8 ultegra di2 maat m (m2472453527) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472404935-stopzetting-grote-collectie-retro-koersmateriaal": {
+    "last_price": 1.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "stopzetting grote collectie retro koersmateriaal (m2472404935) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "veerle",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
