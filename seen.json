@@ -5256,5 +5256,49 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472765472-scott-plasma-10-tijdritfiets-triathlonfiets-te-koop": {
+    "last_price": 2750.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "scott plasma 10 tijdritfiets / triathlonfiets te koop (m2472765472) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472715351-tijdritfiets-stevens": {
+    "last_price": 2750.0,
+    "last_price_source": "search_card_price",
+    "last_title": "tijdritfiets stevens (m2472715351) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472549420-specialized-s-works-shiv-maat-m-ultegra-di2-12-speed": {
+    "last_price": 7200.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "specialized s-works shiv – maat m – ultegra di2 12-speed (m2472549420) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2472539051-canyon-speedmax-cf-maat-m": {
+    "last_price": 3000.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon speedmax cf (maat m) (m2472539051) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
