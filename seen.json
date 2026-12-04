@@ -5300,5 +5300,27 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2473058028-orbea-ordu-tijdritfiets-carbon-maat-m-zo-goed-als-nieuw": {
+    "last_price": 26.0,
+    "last_price_source": "search_card_price",
+    "last_title": "orbea ordu tijdritfiets carbon maat m zo goed als nieuw (m2473058028) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "baarle-hertog",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2473178620-scott-foil-15-carbon-shimano-ultegra-di2-maat-m-54": {
+    "last_price": 15.0,
+    "last_price_source": "search_card_price",
+    "last_title": "scott foil 15 – carbon – shimano ultegra di2 – maat m/54 (m2473178620) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "opglabbeek",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
