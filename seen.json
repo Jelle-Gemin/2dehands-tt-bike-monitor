@@ -5344,5 +5344,16 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2474209917-orbea-orca-team-20d-maat-60cm-xl-shimano-ultegra": {
+    "last_price": 1500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "orbea orca team 20d | maat 60cm (xl) | shimano ultegra (m2474209917) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "hofstade",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
