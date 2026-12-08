@@ -5377,5 +5377,27 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2474953720-cervelo-p-series": {
+    "last_price": 6500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cervelo p-series (m2474953720) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2474999617-giant-propel-advenced-2-2024": {
+    "last_price": 1900.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "giant propel advenced 2 2024 (m2474999617) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
