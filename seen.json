@@ -5399,5 +5399,27 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2474287494-trek-speedconcept-project-one-ultegra-di2-tijdritfiets": {
+    "last_price": 3750.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "trek speedconcept project one - ultegra di2 - tijdritfiets (m2474287494) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2463463889-a-vendre-orbea-velo-clm-triathlon-ultegra-roue-ez": {
+    "last_price": 300.0,
+    "last_price_source": "search_card_price",
+    "last_title": "🚴 à vendre – orbea vélo clm / triathlon – ultegra – roue ez (m2463463889) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "herseaux",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
