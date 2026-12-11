@@ -5421,5 +5421,38 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2463463889-prix-negociable-a-vendre-orbea-velo-clm-triathlon-u": {
+    "last_price": 2400.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "prix négociable 🚴 à vendre – orbea vélo clm / triathlon – u (m2463463889) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2475608878-cadex-tri-ff": {
+    "last_price": 2400.0,
+    "last_price_source": "search_card_price",
+    "last_title": "cadex tri ff (m2475608878) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2475669597-bmc-tm01": {
+    "last_price": 1.0,
+    "last_price_source": "search_card_price",
+    "last_title": "bmc tm01 (m2475669597) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "liedekerke +deel borchtlombeek",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
