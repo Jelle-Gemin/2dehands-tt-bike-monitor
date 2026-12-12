@@ -5487,5 +5487,38 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2476168306-tijdritfiets-specialized": {
+    "last_price": 550.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets specialized (m2476168306) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "moorslede",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2476262771-tijdritfiets-zannata-z112-evo-m-z-ffwd-f6r-in-prima-staat": {
+    "last_price": 1450.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets zannata z112 evo m/z ffwd f6r in prima staat. (m2476262771) — fietsen | racefietsen — 2dehands",
+    "last_location": "Kortrijk",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2476225466-miniatuur-koersfietsjes-mountainbike": {
+    "last_price": 11.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "miniatuur koersfietsjes - mountainbike (m2476225466) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "mechelen-aan-de-maas",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
