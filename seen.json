@@ -5454,5 +5454,38 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2475926087-tijdritfiets": {
+    "last_price": 2997.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets (m2475926087) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2475918185-giant-trinity-advanced-pro-tijdritfiets": {
+    "last_price": 3300.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "giant trinity advanced pro tijdritfiets (m2475918185) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2475967903-cadex-tt-frameset-triatlonfiets-tijdritfiets-cadex-topeak": {
+    "last_price": 750.0,
+    "last_price_source": "search_card_price",
+    "last_title": "cadex tt frameset triatlonfiets/tijdritfiets + cadex topeak (m2475967903) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "brussel",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
