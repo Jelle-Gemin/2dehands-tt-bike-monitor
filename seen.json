@@ -5531,5 +5531,27 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2476801925-triatlonfiets": {
+    "last_price": 950.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "triatlonfiets (m2476801925) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "oosteeklo",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2476627332-thompson-force-xl-trek-giant-bianchi-ridley-colnago-canyon": {
+    "last_price": 899.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "thompson force xl trek giant bianchi ridley colnago canyon (m2476627332) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "wayaux",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
