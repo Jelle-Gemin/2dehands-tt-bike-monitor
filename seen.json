@@ -5630,5 +5630,38 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478229906-stopzetting-grote-collectie-retro-koersmateriaal": {
+    "last_price": 1.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "stopzetting grote collectie retro koersmateriaal (m2478229906) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "veerle",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478242962-canyon-speedmax-cf8-disc-2022": {
+    "last_price": 3000.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon speedmax cf8 disc 2022 (m2478242962) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478200120-cadex-tri-frameset-topeak-pakgo-fietskoffer": {
+    "last_price": 2700.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cadex tri frameset + topeak pakgo fietskoffer (m2478200120) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
