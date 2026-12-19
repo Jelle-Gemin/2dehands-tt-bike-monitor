@@ -5674,5 +5674,49 @@
     "last_match": true,
     "last_reason": "match",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478750731-tijdritfiets-kader-sportivo-in-enorm-goede-staat": {
+    "last_price": 450.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets kader sportivo, in enorm goede staat! (m2478750731) — fietsen | racefietsen — 2dehands",
+    "last_location": "Roeselare",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478769658-canyon-x-abus-tijdrit-triathlon-aero-helm": {
+    "last_price": 180.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon x abus tijdrit / triathlon aero helm (m2478769658) — fietsen | racefietsen — 2dehands",
+    "last_location": "Oostende Zandvoorde +Oostende",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": true
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478770552-2026-factor-slick-ironman-triathlon-triathlonfiets-tt-fiets": {
+    "last_price": 4900.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "2026 factor slick ironman triathlon triathlonfiets tt fiets (m2478770552) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2478767516-specialized-tarmac-sl6-medium": {
+    "last_price": 2200.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "specialized tarmac sl6, medium (m2478767516) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
