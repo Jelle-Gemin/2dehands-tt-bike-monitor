@@ -5718,5 +5718,16 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2479127718-cadex-giant-triatlonfiets-tijdritfiets-topeak-pakgo-x": {
+    "last_price": 4500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cadex (giant) triatlonfiets/tijdritfiets + topeak pakgo x (m2479127718) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
