@@ -5740,5 +5740,27 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2479494238-tt-fiets-tijdritfiets-triathlonfiets-bmc-tm02-compleet": {
+    "last_price": 1650.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tt fiets / tijdritfiets / triathlonfiets bmc tm02 - compleet (m2479494238) — fietsen | racefietsen — 2dehands",
+    "last_location": "Ieper",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2479404832-retro-koersfiets-55-single-speed-fixie": {
+    "last_price": 115.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "retro koersfiets (55) single speed “fixie” (m2479404832) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "sint-amands",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
