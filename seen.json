@@ -5894,5 +5894,27 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481162664-cervelo-p3-triathlonfiets-maat-54-my-length-179cm": {
+    "last_price": 880.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cervélo p3 triathlonfiets maat 54 (my length 179cm) (m2481162664) — fietsen | racefietsen — 2dehands",
+    "last_location": "Oostende Zandvoorde +Oostende",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": true
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481204585-sworks-shiv-tt": {
+    "last_price": 8999.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "sworks shiv tt (m2481204585) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
