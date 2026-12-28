@@ -5916,5 +5916,71 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481561824-specialized-shiv-tijdritfiets-in-meer-dan-uitmuntende-staat": {
+    "last_price": 1750.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "specialized shiv tijdritfiets -in meer dan uitmuntende staat (m2481561824) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481568231-tijdritfiets-scott-plasma": {
+    "last_price": 6500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "tijdritfiets scott plasma (m2481568231) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481681427-argon18-tijdritfiets": {
+    "last_price": 2950.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "argon18 tijdritfiets (m2481681427) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481586222-cadex-tri-ff-frameset-triatlonfiets-tijdritfiets": {
+    "last_price": 3500.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cadex tri ff frameset triatlonfiets/tijdritfiets (m2481586222) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481643672-koga-tijdrit-triathlon-fiets": {
+    "last_price": 3200.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "koga tijdrit/triathlon fiets (m2481643672) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481677335-canyon-speedmax-cfr-tt": {
+    "last_price": 5400.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon speedmax cfr tt (m2481677335) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
