@@ -5982,5 +5982,49 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481924252-stopzetting-grote-collectie-retro-koersmateriaal": {
+    "last_price": 1.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "stopzetting grote collectie retro koersmateriaal (m2481924252) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "veerle",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2482099773-cadex-giant-tri-ff-frameset-triatlonfiets-tijdritfiets": {
+    "last_price": 2600.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cadex (giant) tri ff frameset triatlonfiets/tijdritfiets (m2482099773) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481984023-zannata-z112-tijdritfiets": {
+    "last_price": 850.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "zannata z112 tijdritfiets (m2481984023) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "baal+deel van betekom",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481162664-reserved-cervelo-p3-triathlonfiets-maat-54-i-m-179cm": {
+    "last_price": 880.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "[reserved] cervélo p3 triathlonfiets maat 54 (i'm 179cm) (m2481162664) — fietsen | racefietsen — 2dehands",
+    "last_location": "Oostende Zandvoorde +Oostende",
+    "last_location_raw": null,
+    "last_province": "West-Vlaanderen",
+    "last_match": true,
+    "last_reason": "match",
+    "last_has_power_meter": true
   }
 }
