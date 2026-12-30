@@ -6048,5 +6048,27 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2482524121-cube-aerium-c-68-sl-high-2023-tijdritfiets-triatlonfiets-m": {
+    "last_price": 4000.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cube aerium c:68 sl high 2023 tijdritfiets/triatlonfiets m (m2482524121) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2482619970-canyon-speedmax-cf-7-ultegra-di2": {
+    "last_price": 7.0,
+    "last_price_source": "search_card_price",
+    "last_title": "canyon speedmax cf 7 ultegra di2 (m2482619970) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "schriek",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
