@@ -6037,5 +6037,16 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2482356861-scott-plasma-10-m": {
+    "last_price": 1100.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "scott plasma 10 (m) (m2482356861) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "putte",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
