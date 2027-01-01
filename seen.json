@@ -6103,5 +6103,27 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2483173265-giant-trinity-advanced-sl-taille-s-neuf-triathlon-clm": {
+    "last_price": 2799.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "giant trinity advanced sl, taille s – neuf – triathlon/clm (m2483173265) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2483171173-giant-trinity-advanced-sl-frameset-s-new-triathlon-tt": {
+    "last_price": 2799.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "giant trinity advanced sl frameset s - new - triathlon/tt (m2483171173) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
