@@ -6081,5 +6081,27 @@
     "last_match": false,
     "last_reason": "buiten_regio",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2481006397-canyon-koersfiets-ideaal-voor-triatlon": {
+    "last_price": 850.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "canyon koersfiets ideaal voor triatlon (m2481006397) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "olen",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2483088979-racefiets-specialized-s-works-venge-cavendish-maat-56": {
+    "last_price": 2200.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "racefiets specialized s-works venge cavendish maat 56 (m2483088979) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": null,
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "boven_budget",
+    "last_has_power_meter": false
   }
 }
