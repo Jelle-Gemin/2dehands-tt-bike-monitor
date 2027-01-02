@@ -6125,5 +6125,16 @@
     "last_match": false,
     "last_reason": "boven_budget",
     "last_has_power_meter": false
+  },
+  "https://www.2dehands.be/v/fietsen-en-brommers/fietsen-racefietsen/m2483357206-cube-agree-sl-2022-maat-60-xl": {
+    "last_price": 1000.0,
+    "last_price_source": "jsonld_offers",
+    "last_title": "cube agree sl 2022 maat 60 xl (m2483357206) — fietsen | racefietsen — 2dehands",
+    "last_location": null,
+    "last_location_raw": "duffel",
+    "last_province": null,
+    "last_match": false,
+    "last_reason": "buiten_regio",
+    "last_has_power_meter": false
   }
 }
